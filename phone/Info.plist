@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>NSFaceIDUsageDescription</key><string>Your face opens the one password that is needed for the command you approve.</string>
+<key>NSCameraUsageDescription</key><string>To scan the code that connects this iPhone to your computer.</string>
+<key>BGTaskSchedulerPermittedIdentifiers</key><array><string>nod.update</string></array>
+<key>UIBackgroundModes</key><array><string>fetch</string></array>
+<key>NSAppTransportSecurity</key><dict><key>NSAllowsArbitraryLoads</key><true/></dict>
+<key>NSLocalNetworkUsageDescription</key><string>To see the requests of your own computer on this network.</string>
+<key>NodUpdates</key><string>$(NOD_UPDATES)</string>
+<key>UILaunchScreen</key><dict><key>UIColorName</key><string>Paper</string></dict>
+<key>UISupportedInterfaceOrientations</key><array><string>UIInterfaceOrientationPortrait</string><string>UIInterfaceOrientationLandscapeLeft</string><string>UIInterfaceOrientationLandscapeRight</string></array>
+</dict></plist>
